@@ -20,6 +20,7 @@
   a { color: #862B10; text-decoration-thickness: 1px; text-underline-offset: 3px; }
   a:hover { color: #B0491C; }
   * { box-sizing: border-box; }
+  image-slot, image-slot img { max-width: 100% !important; }
 
   @media (max-width: 1200px) {
     [data-m="hero"] { grid-template-columns: minmax(0, 1fr) !important; gap: 30px !important; }
@@ -35,7 +36,8 @@
     [data-m="aside"] nav, [data-m="aside"] > div { flex-direction: row !important; flex-wrap: wrap !important; gap: 12px 18px !important; }
     [data-m="hero"] { grid-template-columns: 1fr !important; gap: 26px !important; padding: 40px 20px 44px !important; }
     [data-m="hero"] h1 { font-size: 52px !important; }
-    [data-m="hero-img"] { height: 300px !important; }
+    [data-m="hero-img"] { height: 300px !important; width: 100% !important; max-width: 100% !important; }
+    [data-m="hero"] > div:last-child { max-width: 100% !important; }
     [data-m="sect"] { padding: 36px 20px 44px !important; }
     [data-m="sect"] h2 { font-size: 36px !important; }
     [data-m="row"] { grid-template-columns: 1fr !important; gap: 18px !important; }
@@ -68,14 +70,14 @@
 
   <main id="top" style="display: flex; flex-direction: column; min-width: 0;">
 
-    <header data-m="hero" style="display: grid; grid-template-columns: minmax(0, 1000px) 300px; gap: 56px; align-items: center; padding: 96px 64px 88px;">
+    <header data-m="hero" style="display: grid; grid-template-columns: minmax(0, 1000px) minmax(0, 300px); gap: 56px; align-items: center; padding: 96px 64px 88px;">
       <div style="display: flex; flex-direction: column; gap: 22px;">
         <span style="font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #862B10;">INVESTMENT ANALYST BY DAY @ PGIM</span>
         <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 7vw, 104px); line-height: 0.87; letter-spacing: -0.045em; color: #862B10; text-wrap: balance;">but, <br>we love side quests here.</h1>
         <p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 44ch; color: #5A3A28; text-wrap: pretty">welcome to my vault of all the things i've tried during my 5-9 (12 if we're being super honest).</p>
       </div>
       <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div data-m="hero-img" style="height: 340px; border: 2px solid #862B10; border-radius: 16px; overflow: hidden;">
+        <div data-m="hero-img" style="height: 340px; width: 100%; max-width: 100%; border: 2px solid #862B10; border-radius: 16px; overflow: hidden;">
           <image-slot id="site-hero-portrait" shape="rect" placeholder="a photo of you"></image-slot>
         </div>
         <span style="font-family: 'DM Mono', monospace; font-size: 11px; color: #7A5A44;"><br></span>
@@ -225,12 +227,12 @@
 </div>
 
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;showEvents&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showCandid&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;showEvents&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;},&quot;showCandid&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
 class Component extends DCLogic {
   renderVals() {
     return {
       showEvents: this.props.showEvents ?? true,
-      showCandid: this.props.showCandid ?? false
+      showCandid: this.props.showCandid ?? true
     };
   }
 }
