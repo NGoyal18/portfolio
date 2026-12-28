@@ -75,12 +75,26 @@
     .road li::before { top: 0; bottom: 0; left: 9px; right: auto; border-top: 0; border-left: 3px dashed #C0D6ED; }
     .road li::after { top: -2px; }
   }
-  /* typewriter fonts: hero + about */
-  [data-m="hero"] h1 { font-family: 'Special Elite', 'Courier New', monospace !important; font-weight: 400 !important; font-size: clamp(42px, 5.6vw, 82px) !important; line-height: 1.08 !important; letter-spacing: -0.02em !important; }
-  [data-m="hero"] span, [data-m="hero"] p, #about p, #about span { font-family: 'Courier Prime', 'Courier New', monospace !important; }
-  [data-m="hero"] p { font-size: 18px !important; }
-  #about p { font-size: clamp(18px, 1.6vw, 21px) !important; line-height: 1.7 !important; letter-spacing: 0 !important; max-width: 60ch !important; }
-  @media (max-width: 860px) { [data-m="hero"] h1 { font-size: 40px !important; } }
+  .namecard { position: relative; min-height: 440px; display: flex; align-items: center; justify-content: center; padding: 40px 20px; background-color: #FEFAE0; background-image: linear-gradient(90deg, rgba(192,214,237,.65) 50%, transparent 50%), linear-gradient(rgba(192,214,237,.65) 50%, transparent 50%); background-size: 56px 56px; }
+  .namecard h1 { margin: 0; background: #FEFAE0; border: 2px solid #8C2F4F; outline: 8px solid #FEFAE0; padding: 26px 40px 18px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(34px, 5.4vw, 76px); color: #8C2F4F; text-align: center; }
+  .sticker { position: absolute; width: 118px; height: 118px; filter: drop-shadow(0 4px 5px rgba(64,34,46,.3)); pointer-events: none; }
+  .about { position: relative; display: flex; align-items: center; justify-content: center; gap: 64px; padding: 80px 64px 150px; background: #FEFAE0; }
+  .polaroid { position: relative; flex: none; width: 290px; padding: 16px 16px 56px; background: #fff; box-shadow: 0 12px 24px rgba(64,34,46,.2); transform: rotate(-2.5deg); }
+  .polaroid::before { content: ""; position: absolute; top: -13px; left: 90px; width: 110px; height: 28px; background: rgba(192,214,237,.85); transform: rotate(3deg); z-index: 2; }
+  .polaroid .pic { height: 300px; overflow: hidden; }
+  .about .words { max-width: 520px; font-family: 'Courier Prime', 'Courier New', monospace; color: #40222E; }
+  .about h2 { margin: 0 0 18px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 38px; color: #8C2F4F; }
+  .about p { margin: 0 0 16px; font-size: 18px; line-height: 1.7; }
+  .band { height: 46px; border-top: 2px solid #8C2F4F; }
+  .stripes { background: repeating-linear-gradient(90deg, #8C2F4F 0 18px, #FEFAE0 18px 36px); }
+  .gingham { background-color: #FEFAE0; background-image: linear-gradient(90deg, rgba(140,47,79,.55) 50%, transparent 50%), linear-gradient(rgba(140,47,79,.55) 50%, transparent 50%); background-size: 30px 30px; }
+  .grid { background-color: #C0D6ED; background-image: linear-gradient(#FEFAE0 2px, transparent 2px), linear-gradient(90deg, #FEFAE0 2px, transparent 2px); background-size: 22px 22px; }
+  @media (max-width: 860px) {
+    .namecard { min-height: 340px; }
+    .namecard h1 { font-size: 34px; padding: 20px 18px 14px; }
+    .sticker { width: 74px; height: 74px; }
+    .about { flex-direction: column; gap: 36px; padding: 48px 20px 120px; }
+  }
 </style>
 </helmet>
 
@@ -103,29 +117,25 @@
 
   <main id="top" style="display: flex; flex-direction: column; min-width: 0;">
 
-    <header data-m="hero" style="display: grid; grid-template-columns: minmax(0, 1000px) minmax(0, 300px); gap: 56px; align-items: center; padding: 96px 64px 88px;">
-      <div style="display: flex; flex-direction: column; gap: 22px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #8C2F4F;">INVESTMENT ANALYST BY DAY @ PGIM</span>
-        <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 7vw, 104px); line-height: 0.87; letter-spacing: -0.045em; color: #8C2F4F; text-wrap: balance;">but, <br>we love side quests here.</h1>
-        <p style="margin: 0; font-size: 16px; line-height: 1.5; max-width: 44ch; color: #40222E; text-wrap: pretty">welcome to my vault of all the things i've tried during my 5-9 (12 if we're being super honest).</p>
-      </div>
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        <div data-m="hero-img" style="height: 340px; width: 100%; max-width: 100%; border: 2px solid #8C2F4F; border-radius: 16px; overflow: hidden;">
-          <image-slot id="site-hero-portrait" shape="rect" placeholder="a photo of you"></image-slot>
-        </div>
-        <span style="font-family: 'DM Mono', monospace; font-size: 11px; color: #40222E;"><br></span>
-      </div>
+    <header class="namecard">
+      <img class="sticker" src="/img/stickers/airmail.svg" alt="" style="left:6%;top:36px;transform:rotate(-9deg)">
+      <img class="sticker" src="/img/stickers/camera.svg" alt="" style="right:7%;top:44px;transform:rotate(8deg)">
+      <img class="sticker" src="/img/stickers/coffee.svg" alt="" style="left:13%;bottom:30px;transform:rotate(7deg)">
+      <img class="sticker" src="/img/stickers/lipstick.svg" alt="" style="right:14%;bottom:28px;transform:rotate(-10deg)">
+      <h1>nandini goyal</h1>
     </header>
 
-    <section id="about" data-m="about" style="display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 40px; align-items: center; border-top: 2px solid #8C2F4F; padding: 60px 64px 72px;">
-      <div style="width: 220px; height: 220px; border: 2px solid #8C2F4F; border-radius: 999px; overflow: hidden;">
-        <image-slot id="site-portrait" shape="circle" placeholder="a photo of you"></image-slot>
+    <section id="about" class="about">
+      <div class="polaroid"><div class="pic"><image-slot id="site-portrait" shape="rect" placeholder="a photo of you"></image-slot></div></div>
+      <div class="words">
+        <h2>hi, i'm nandini.</h2>
+        <p>i like problems with a lot of moving parts and no clean answer. that's how i ended up decoding skincare labels, building an app for my own confusion in the beauty aisle, and teaching myself to edit videos.</p>
+        <p>by day i'm an investment analyst at PGIM, with a finance degree and CS minor from northeastern.</p>
       </div>
-      <div style="display: flex; flex-direction: column; gap: 16px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #40222E;">01 &nbsp;about</span><p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; letter-spacing: -0.01em; max-width: 46ch; color: #8C2F4F; text-wrap: pretty;">I’m Nandini, an investment analyst at PGIM. I graduated Northeastern University with a BS in Finance and a CS minor. I like problems with a lot of moving parts and no clean answer, which is probably why I keep ending up in weird corners outside of finance: reverse-engineering what's actually in your skincare, building an app because I couldn't find one that solved my confusion in the beauty aisle, teaching myself to edit videos to practice storytelling, just to name a few. These days, you can find me crafting, vlogging, reading a thriller, or bookmarking yet another cafe on Beli. I hope all of my side quests inspire you to pursue one too.</p>
-        
-      </div>
+      <img class="sticker" src="/img/stickers/typewriter.svg" alt="" style="right:5%;bottom:14px;transform:rotate(6deg)">
     </section>
+
+    <div class="band stripes"></div>
 
     <section id="building" data-m="sect" style="background: #C0D6ED; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
@@ -161,6 +171,8 @@
         </sc-if>
       </div>
     </section>
+
+    <div class="band gingham"></div>
 
     <section id="creating" data-m="sect" style="background: #8C2F4F; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
@@ -199,6 +211,8 @@
         </sc-if>
       </div>
     </section>
+
+    <div class="band grid"></div>
 
     <section id="connecting" data-m="sect" style="background: #40222E; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
