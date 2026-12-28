@@ -24,6 +24,7 @@
   .photos { columns: 3 280px; column-gap: 26px; }
   figure { break-inside: avoid; margin-bottom: 26px; background: #fff; padding: 12px 12px 14px; box-shadow: 0 10px 20px rgba(64,34,46,.2); }
   figure img { display: block; width: 100%; height: auto; }
+  .ph { display: flex; align-items: center; justify-content: center; background: #FEFAE0; border: 2px dashed #8C2F4F; color: #8C2F4F; font-size: 14px; }
   figcaption { font-size: 14px; padding-top: 12px; }
   footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; background: #8C2F4F; padding: 26px 56px; color: #FEFAE0; font-size: 14px; }
   @media (max-width: 860px) { .bar, header, main, footer { padding-left: 20px; padding-right: 20px; } }
@@ -34,13 +35,21 @@
 <header>
   <span class="label">03 · creating — photography</span>
   <h1>gallery</h1>
-  <p>some of my favorite photographs.</p>
+  <p>shot on canon eos rebel t7.</p>
 </header>
 <main>
   <h2>favorites</h2>
   <div class="photos">
     <!-- add one figure per photo -->
     <figure><img src="/img/gallery/waterfall-on-camera.webp" alt="A Canon camera showing a waterfall photo on its screen" loading="lazy"><figcaption>the waterfall, fresh off the camera</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:3/4">photo 2</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:4/3">photo 3</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:1/1">photo 4</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:4/3">photo 5</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:3/4">photo 6</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:1/1">photo 7</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:3/4">photo 8</div><figcaption>caption coming soon</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:4/3">photo 9</div><figcaption>caption coming soon</figcaption></figure>
   </div>
 </main>
 <footer><span>© 2026 — always creating.</span><a href="mailto:nandinigoyal450@gmail.com">nandinigoyal450@gmail.com</a></footer>
