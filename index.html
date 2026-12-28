@@ -13,10 +13,10 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Karla:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;family=La+Belle+Aurore&amp;family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=La+Belle+Aurore&amp;family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
 <style>
-  body { margin: 0; background: #FEFAE0; font-family: Karla, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { margin: 0; background: #FEFAE0; font-family: 'Courier Prime', 'Courier New', monospace; -webkit-font-smoothing: antialiased; }
   a { color: #8C2F4F; text-decoration-thickness: 1px; text-underline-offset: 3px; }
   a:hover { color: #40222E; }
   * { box-sizing: border-box; }
@@ -55,18 +55,18 @@
   .postit::before { content: ""; position: absolute; top: -8px; left: -26px; width: 84px; height: 24px; background: rgba(255,255,255,.55); box-shadow: 0 1px 3px rgba(0,0,0,.14); transform: rotate(-40deg); z-index: 2; }
   .postit .pic { height: 180px; overflow: hidden; }
   .postit.big .pic { height: 250px; }
-  .postit h3 { margin: 14px 0 6px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #8C2F4F; }
+  .postit h3 { margin: 14px 0 6px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 24px; letter-spacing: -0.01em; color: #8C2F4F; }
   .postit p { margin: 0 0 8px; font-size: 16px; line-height: 1.5; color: #40222E; }
-  .postit a { font-family: 'DM Mono', monospace; font-size: 13px; }
+  .postit a { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px; }
   @media (max-width: 860px) { .board { grid-template-columns: minmax(0, 1fr); } .postit, .postit.big { grid-column: auto; } }
   .road { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1180px; }
   .road li { position: relative; padding: 0 22px 0 0; display: flex; flex-direction: column; }
-  .road .when { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #FEFAE0; padding-bottom: 46px; }
+  .road .when { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #FEFAE0; padding-bottom: 46px; }
   .road li::before { content: ""; position: absolute; top: 37px; left: 0; right: 0; border-top: 3px dashed #C0D6ED; }
   .road li::after { content: ""; position: absolute; top: 28px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: #C0D6ED; border: 4px solid #FEFAE0; }
   .road li.now::after { background: #8C2F4F; }
   .road .stop { flex: 1; background: #FEFAE0; border: 2px solid #8C2F4F; border-radius: 16px; padding: 22px; }
-  .road h3 { margin: 0 0 8px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #8C2F4F; }
+  .road h3 { margin: 0 0 8px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 24px; letter-spacing: -0.01em; color: #8C2F4F; }
   .road p { margin: 0; font-size: 16px; line-height: 1.55; color: #40222E; }
   @media (max-width: 860px) {
     .road { grid-template-columns: minmax(0, 1fr); }
@@ -126,14 +126,14 @@
 <div data-m="shell" style="display: grid; grid-template-columns: 232px minmax(0, 1fr); min-height: 100vh; background: #FEFAE0;">
 
   <aside data-m="aside" style="position: sticky; top: 0; align-self: start; height: 100vh; display: flex; flex-direction: column; justify-content: space-between; gap: 30px; padding: 34px 26px; background: #40222E;">
-    <a href="#top" style="font-family: 'DM Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #C0D6ED; text-decoration: none;">NANDINI GOYAL</a>
-    <nav style="display: flex; flex-direction: column; gap: 16px; font-family: 'DM Mono', monospace; font-size: 14px;">
+    <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #C0D6ED; text-decoration: none;">NANDINI GOYAL</a>
+    <nav style="display: flex; flex-direction: column; gap: 16px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">
       <a href="#about" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">01 &nbsp;about</a>
       <a href="#building" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">02 &nbsp;building</a>
       <a href="#creating" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">03 &nbsp;creating</a>
       <a href="#connecting" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">04 &nbsp;connecting</a>
     </nav>
-    <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'DM Mono', monospace; font-size: 13px;">
+    <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">
       <a href="mailto:nandinigoyal450@gmail.com" style="color: #C0D6ED;">email</a>
       <a href="https://www.linkedin.com/in/nandini-goyal-" target="_blank" rel="noopener" style="color: #C0D6ED;">linkedin</a>
       <a href="/Nandini-Goyal-Resume.pdf" download="" style="color: #C0D6ED;">resume ↓</a>
@@ -162,8 +162,8 @@
     
     <section id="building" data-m="sect" style="background: #C0D6ED; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #8C2F4F;">02</span>
-        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #8C2F4F;">building</h2>
+        <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; color: #8C2F4F;">02</span>
+        <h2 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.01em; color: #8C2F4F;">building</h2>
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 22px; max-width: 1180px;">
@@ -172,10 +172,10 @@
             <image-slot id="site-beautyapp" shape="rounded" radius="10" placeholder="app screenshot"></image-slot>
           </div>
           <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Founder · iOS app</span>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #8C2F4F;">glo</h3>
+            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Founder · iOS app</span>
+            <h3 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.01em; color: #8C2F4F;">glo</h3>
             <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #40222E; text-wrap: pretty;">a social beauty review app to promote honesty and transparency around product experiences. designed, built, and shipped it to the App Store solo.</p>
-            <a href="/glo" style="font-family: 'DM Mono', monospace; font-size: 13px;">the full story →</a>
+            <a href="/glo" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">the full story →</a>
           </div>
         </article>
 
@@ -185,10 +185,10 @@
             <image-slot id="site-synth" shape="rounded" radius="10" placeholder="tool screenshot"></image-slot>
           </div>
           <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Web app · MVP</span>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #8C2F4F;">candid</h3>
+            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Web app · MVP</span>
+            <h3 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.01em; color: #8C2F4F;">candid</h3>
             <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #40222E; text-wrap: pretty;">determines whether you should try a beauty product or not based on your skin profile.</p>
-            <a href="https://candid-app-kappa.vercel.app/" target="_blank" rel="noopener" style="font-family: 'DM Mono', monospace; font-size: 13px;">try it →</a>
+            <a href="https://candid-app-kappa.vercel.app/" target="_blank" rel="noopener" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">try it →</a>
           </div>
         </article>
         </sc-if>
@@ -199,21 +199,21 @@
 
     <section id="creating" data-m="sect" style="background: #8C2F4F; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #FEFAE0;">03</span>
-        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #FEFAE0;">creating</h2>
+        <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; color: #FEFAE0;">03</span>
+        <h2 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.01em; color: #FEFAE0;">creating</h2>
       </div>
       <div class="board">
         <div class="postit big">
           <div class="pic"><image-slot id="site-vlogs" shape="rounded" radius="10" src="./uploads/IMG_0062.jpeg" placeholder="vlog thumbnail"></image-slot></div>
           <h3>daily vlogs</h3>
           <p>started these to learn how to edit but now i can't stop vlogging! little clips of my life &lt;3</p>
-          <a href="/vlogs" style="font-family: 'DM Mono', monospace; font-size: 13px;">watch the highlights →</a>
+          <a href="/vlogs" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">watch the highlights →</a>
         </div>
         <div class="postit big">
           <div class="pic"><image-slot id="site-ingredients" shape="rounded" radius="10" placeholder="label / product shot"></image-slot></div>
           <h3>beauty deep dives</h3>
           <p>reading the back of the bottle so you don’t have to: what’s in it, what it does, and what’s just marketing.</p>
-          <a href="/deep-dives" style="font-family: 'DM Mono', monospace; font-size: 13px;">see the series →</a>
+          <a href="/deep-dives" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">see the series →</a>
         </div>
         <sc-if value="{{ showEvents }}" hint-placeholder-val="{{ true }}">
         <div class="postit">
@@ -239,8 +239,8 @@
 
     <section id="connecting" data-m="sect" style="background: #40222E; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #FEFAE0;">04</span>
-        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #FEFAE0;">connecting</h2>
+        <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; color: #FEFAE0;">04</span>
+        <h2 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.01em; color: #FEFAE0;">connecting</h2>
       </div>
       <ol class="road">
         <li class=""><span class="when">high school</span><div class="stop"><h3>women in STEM</h3><p>where i started creating spaces for women, through a women in STEM nonprofit.</p></div></li>
@@ -250,8 +250,8 @@
     </section>
 
     <footer data-m="foot" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; background: #8C2F4F; padding: 30px 64px;">
-      <span style="font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.08em; color: #FEFAE0;">© 2026 — always creating.</span>
-      <a href="#top" style="font-family: 'DM Mono', monospace; font-size: 12px; color: #C0D6ED;">back to top ↑</a>
+      <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; letter-spacing: 0.08em; color: #FEFAE0;">© 2026 — always creating.</span>
+      <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; color: #C0D6ED;">back to top ↑</a>
     </footer>
 
   </main>
