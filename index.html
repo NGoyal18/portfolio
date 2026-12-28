@@ -56,18 +56,18 @@
   .postit .pic { height: 180px; overflow: hidden; }
   .postit.big .pic { height: 250px; }
   .postit h3 { margin: 14px 0 6px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 24px; letter-spacing: -0.01em; color: #8C2F4F; }
-  .postit p { margin: 0 0 8px; font-size: 16px; line-height: 1.5; color: #40222E; }
-  .postit a { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px; }
+  .postit p { margin: 0 0 8px; font-size: 17px; line-height: 1.5; color: #40222E; }
+  .postit a { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; }
   @media (max-width: 860px) { .board { grid-template-columns: minmax(0, 1fr); } .postit, .postit.big { grid-column: auto; } }
   .road { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1180px; }
   .road li { position: relative; padding: 0 22px 0 0; display: flex; flex-direction: column; }
-  .road .when { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #FEFAE0; padding-bottom: 46px; }
+  .road .when { font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: #FEFAE0; padding-bottom: 46px; }
   .road li::before { content: ""; position: absolute; top: 37px; left: 0; right: 0; border-top: 3px dashed #C0D6ED; }
   .road li::after { content: ""; position: absolute; top: 28px; left: 0; width: 14px; height: 14px; border-radius: 50%; background: #C0D6ED; border: 4px solid #FEFAE0; }
   .road li.now::after { background: #8C2F4F; }
   .road .stop { flex: 1; background: #FEFAE0; border: 2px solid #8C2F4F; border-radius: 16px; padding: 22px; }
   .road h3 { margin: 0 0 8px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 24px; letter-spacing: -0.01em; color: #8C2F4F; }
-  .road p { margin: 0; font-size: 16px; line-height: 1.55; color: #40222E; }
+  .road p { margin: 0; font-size: 17px; line-height: 1.55; color: #40222E; }
   @media (max-width: 860px) {
     .road { grid-template-columns: minmax(0, 1fr); }
     .road li { padding: 0 0 26px 34px; }
@@ -83,7 +83,7 @@
   .sheet { position: relative; padding: 44px 56px 66px 104px; color: #40222E; font-family: 'Courier Prime', 'Courier New', monospace; clip-path: polygon(0% 0%,3% 0.3%,6% 0.1%,9% 0.5%,12% 0.2%,15% 0.1%,18% 0.5%,21% 1.1%,24% 1.0%,27% 0.9%,30% 0.3%,33% 0.6%,36% 0.3%,39% 0.2%,42% 0.1%,45% 0.3%,48% 1.1%,51% 1.0%,54% 1.0%,57% 1.0%,60% 0.2%,63% 0.4%,66% 0.8%,69% 0.9%,72% 1.0%,75% 1.1%,78% 0.1%,81% 0.7%,84% 0.8%,87% 0.6%,90% 0.2%,93% 0.6%,96% 0.1%,99% 1.1%,100% 0%,98.9% 4%,99.3% 8%,99.6% 12%,98.8% 16%,99.3% 20%,98.9% 24%,98.9% 28%,99.3% 32%,99.5% 36%,99.2% 40%,99.4% 44%,99.8% 48%,99.6% 52%,98.9% 56%,99.9% 60%,99.9% 64%,99.2% 68%,99.6% 72%,99.3% 76%,99.4% 80%,99.6% 84%,98.7% 88%,99.7% 92%,99.5% 96%,100% 98.6%,98% 99.5%,96% 98.4%,94% 99.3%,92% 99.1%,90% 98.1%,88% 99.2%,86% 98.5%,84% 97.6%,82% 99.7%,80% 99.8%,78% 99.4%,76% 98.0%,74% 98.4%,72% 99.4%,70% 99.1%,68% 99.5%,66% 98.8%,64% 99.9%,62% 98.2%,60% 97.7%,58% 97.5%,56% 98.1%,54% 97.5%,52% 100.0%,50% 99.2%,48% 97.5%,46% 98.0%,44% 98.9%,42% 97.5%,40% 98.4%,38% 97.9%,36% 99.2%,34% 99.5%,32% 98.8%,30% 99.6%,28% 99.0%,26% 97.5%,24% 99.1%,22% 100.0%,20% 99.9%,18% 99.6%,16% 98.0%,14% 99.1%,12% 99.2%,10% 99.7%,8% 97.4%,6% 98.9%,4% 99.5%,2% 99.8%,0% 99%);
     background: radial-gradient(circle at 26px 20px, rgba(64,34,46,.28) 9px, transparent 10px) 0 24px / 100% 64px repeat-y, linear-gradient(90deg, transparent 76px, rgba(140,47,79,.6) 76px 78px, transparent 78px), repeating-linear-gradient(transparent 0 31px, rgba(110,140,185,.5) 31px 32px) 0 12px, var(--grain), #f6f1da; }
   .about h2 { margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 40px; line-height: 64px; color: #8C2F4F; }
-  .about p { margin: 0 0 32px; font-size: 18px; line-height: 32px; }
+  .about p { margin: 0 0 32px; font-size: 17px; line-height: 32px; }
   .stamp { position: absolute; right: -44px; top: -46px; width: 128px; transform: rotate(9deg); filter: drop-shadow(0 4px 4px rgba(64,34,46,.3)); }
   .star { position: absolute; left: -46px; bottom: -30px; width: 112px; transform: rotate(-12deg); filter: drop-shadow(0 5px 5px rgba(64,34,46,.35)); }
   .polaroid { position: absolute; right: -120px; bottom: -44px; width: 176px; padding: 10px 10px 34px; background: #fff; box-shadow: 0 10px 20px rgba(64,34,46,.25); transform: rotate(5deg); }
@@ -92,7 +92,7 @@
   @media (max-width: 860px) {
     .about { padding: 64px 16px 56px; }
     .sheet { padding: 30px 20px 50px 52px; background: linear-gradient(90deg, transparent 36px, rgba(140,47,79,.6) 36px 38px, transparent 38px), repeating-linear-gradient(transparent 0 31px, rgba(110,140,185,.5) 31px 32px) 0 30px, var(--grain), #f6f1da; }
-    .about h2 { font-size: 30px; } .about p { font-size: 16px; }
+    .about h2 { font-size: 30px; } .about p { font-size: 17px; }
     .scrap { left: -8px; top: 62%; bottom: auto; height: 260px; width: 70%; } .star { left: -8px; width: 76px; } .stamp { right: -6px; width: 84px; top: -36px; }
   }
   /* textures: denim, corduroy, felt */
@@ -115,25 +115,25 @@
   .postit::before { background: rgba(232,220,185,.7); box-shadow: none; clip-path: polygon(1% 0, 99% 2%, 97% 50%, 100% 98%, 2% 100%, 0 52%); }
   .postit .pic { filter: none; }
   .postit .pic image-slot::part(frame) { border-radius: 0; }
-  .board .postit:nth-of-type(1)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.28%,20% 0.33%,40% 0.36%,60% 0.42%,80% 0.33%,100% 0.42%,99.99% 20%,99.79% 40%,99.58% 60%,99.71% 80%,100% 99.59%,80% 99.95%,60% 99.79%,40% 99.89%,20% 99.76%,0% 99.74%,0.01% 80%,0.10% 60%,0.13% 40%,0.41% 20%); }
-  .board .postit:nth-of-type(2)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.34%,20% 0.07%,40% 0.36%,60% 0.06%,80% 0.28%,100% 0.06%,100.00% 20%,99.61% 40%,99.91% 60%,99.90% 80%,100% 99.56%,80% 99.61%,60% 99.87%,40% 99.57%,20% 99.76%,0% 99.69%,0.09% 80%,0.42% 60%,0.31% 40%,0.43% 20%); }
-  .board .postit:nth-of-type(3)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.40%,20% 0.13%,40% 0.16%,60% 0.07%,80% 0.07%,100% 0.03%,99.86% 20%,99.73% 40%,100.00% 60%,99.69% 80%,100% 99.85%,80% 99.86%,60% 99.63%,40% 99.78%,20% 99.86%,0% 99.78%,0.32% 80%,0.03% 60%,0.44% 40%,0.01% 20%); }
-  .board .postit:nth-of-type(4)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.34%,20% 0.38%,40% 0.01%,60% 0.35%,80% 0.16%,100% 0.26%,100.00% 20%,99.98% 40%,99.92% 60%,99.57% 80%,100% 99.91%,80% 99.66%,60% 99.58%,40% 99.58%,20% 99.85%,0% 99.84%,0.24% 80%,0.35% 60%,0.05% 40%,0.34% 20%); }
-  .board .postit:nth-of-type(5)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.36%,20% 0.39%,40% 0.02%,60% 0.43%,80% 0.04%,100% 0.15%,99.73% 20%,99.59% 40%,99.85% 60%,99.58% 80%,100% 99.75%,80% 99.86%,60% 99.86%,40% 99.92%,20% 99.96%,0% 99.93%,0.31% 80%,0.45% 60%,0.07% 40%,0.02% 20%); }
+  .board .postit:nth-of-type(1)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.6%,4% 0.7%,8% 1.2%,12% 0.6%,16% 0.7%,20% 0.8%,24% 0.2%,28% 0.7%,32% 0.8%,36% 1.0%,40% 0.1%,44% 0.4%,48% 0.1%,52% 1.1%,56% 0.9%,60% 0.1%,64% 1.3%,68% 1.3%,72% 0.9%,76% 0.8%,80% 0.2%,84% 0.0%,88% 0.7%,92% 0.1%,96% 0.2%,100% 0.3%,100.0% 4%,99.4% 8%,99.4% 12%,98.9% 16%,99.3% 20%,99.2% 24%,99.4% 28%,99.1% 32%,99.4% 36%,99.6% 40%,98.7% 44%,98.7% 48%,98.9% 52%,99.1% 56%,99.6% 60%,99.7% 64%,99.6% 68%,99.9% 72%,99.0% 76%,99.5% 80%,98.9% 84%,99.5% 88%,98.8% 92%,98.9% 96%,100% 100.0%,96% 99.7%,92% 98.8%,88% 99.4%,84% 98.7%,80% 99.5%,76% 99.9%,72% 99.2%,68% 99.0%,64% 99.6%,60% 99.9%,56% 99.6%,52% 98.7%,48% 99.0%,44% 99.8%,40% 99.7%,36% 99.9%,32% 99.9%,28% 99.0%,24% 99.8%,20% 99.3%,16% 99.4%,12% 99.8%,8% 99.0%,4% 99.8%,0% 99.2%,0.2% 96%,0.5% 92%,0.3% 88%,0.4% 84%,1.3% 80%,1.0% 76%,0.4% 72%,1.2% 68%,0.3% 64%,0.5% 60%,1.1% 56%,0.8% 52%,0.1% 48%,1.3% 44%,0.3% 40%,0.3% 36%,1.0% 32%,0.4% 28%,0.4% 24%,0.1% 20%,0.1% 16%,0.8% 12%,0.3% 8%,0.8% 4%); }
+  .board .postit:nth-of-type(2)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.5%,4% 0.6%,8% 1.2%,12% 0.6%,16% 0.7%,20% 1.1%,24% 0.2%,28% 0.2%,32% 1.2%,36% 1.1%,40% 0.3%,44% 0.2%,48% 1.0%,52% 1.2%,56% 0.3%,60% 1.2%,64% 1.1%,68% 0.8%,72% 0.5%,76% 0.1%,80% 0.1%,84% 1.3%,88% 0.3%,92% 0.9%,96% 0.3%,100% 1.1%,99.2% 4%,99.6% 8%,99.8% 12%,99.1% 16%,99.9% 20%,99.7% 24%,99.3% 28%,98.9% 32%,99.2% 36%,99.6% 40%,98.8% 44%,99.7% 48%,100.0% 52%,99.7% 56%,99.4% 60%,99.9% 64%,99.8% 68%,99.5% 72%,99.3% 76%,99.8% 80%,99.5% 84%,98.8% 88%,98.7% 92%,99.1% 96%,100% 99.1%,96% 99.2%,92% 99.8%,88% 100.0%,84% 100.0%,80% 98.8%,76% 99.1%,72% 98.7%,68% 100.0%,64% 99.2%,60% 99.4%,56% 99.1%,52% 99.6%,48% 98.7%,44% 99.9%,40% 99.3%,36% 99.0%,32% 98.8%,28% 99.0%,24% 99.1%,20% 99.0%,16% 98.8%,12% 99.5%,8% 99.1%,4% 98.8%,0% 98.9%,0.5% 96%,1.0% 92%,1.1% 88%,0.7% 84%,0.8% 80%,0.5% 76%,0.8% 72%,0.8% 68%,0.1% 64%,0.8% 60%,1.3% 56%,1.1% 52%,0.9% 48%,0.5% 44%,1.0% 40%,0.8% 36%,0.6% 32%,1.1% 28%,0.1% 24%,1.0% 20%,0.0% 16%,0.8% 12%,0.6% 8%,0.3% 4%); }
+  .board .postit:nth-of-type(3)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.9%,4% 0.6%,8% 0.8%,12% 1.2%,16% 0.3%,20% 0.0%,24% 0.4%,28% 0.9%,32% 0.3%,36% 0.2%,40% 1.2%,44% 0.9%,48% 0.6%,52% 1.2%,56% 0.4%,60% 0.9%,64% 0.3%,68% 0.6%,72% 1.0%,76% 1.2%,80% 1.1%,84% 0.5%,88% 0.8%,92% 0.4%,96% 0.2%,100% 0.6%,98.9% 4%,98.9% 8%,99.1% 12%,98.8% 16%,99.6% 20%,99.8% 24%,99.4% 28%,99.6% 32%,99.7% 36%,99.5% 40%,99.2% 44%,99.4% 48%,99.6% 52%,98.9% 56%,98.7% 60%,99.4% 64%,99.9% 68%,100.0% 72%,98.9% 76%,99.9% 80%,99.1% 84%,99.3% 88%,99.6% 92%,99.0% 96%,100% 100.0%,96% 99.8%,92% 99.4%,88% 100.0%,84% 98.9%,80% 99.7%,76% 99.8%,72% 99.9%,68% 99.2%,64% 99.4%,60% 99.2%,56% 99.1%,52% 99.0%,48% 98.8%,44% 99.1%,40% 99.7%,36% 99.4%,32% 99.8%,28% 100.0%,24% 99.4%,20% 99.1%,16% 99.8%,12% 99.6%,8% 99.6%,4% 99.1%,0% 99.3%,0.8% 96%,1.0% 92%,0.5% 88%,1.0% 84%,1.2% 80%,0.1% 76%,1.2% 72%,0.9% 68%,0.2% 64%,0.6% 60%,0.8% 56%,1.2% 52%,0.5% 48%,0.7% 44%,1.1% 40%,1.0% 36%,1.2% 32%,0.6% 28%,0.8% 24%,0.3% 20%,0.9% 16%,1.1% 12%,0.8% 8%,0.9% 4%); }
+  .board .postit:nth-of-type(4)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.3%,4% 1.2%,8% 1.3%,12% 1.3%,16% 0.7%,20% 1.0%,24% 0.4%,28% 1.2%,32% 1.1%,36% 0.5%,40% 0.1%,44% 0.6%,48% 0.7%,52% 1.0%,56% 0.6%,60% 0.0%,64% 1.1%,68% 0.1%,72% 1.0%,76% 0.2%,80% 0.4%,84% 1.0%,88% 0.2%,92% 0.2%,96% 0.7%,100% 0.9%,98.9% 4%,99.1% 8%,98.8% 12%,99.4% 16%,98.8% 20%,99.9% 24%,99.7% 28%,99.3% 32%,99.6% 36%,99.1% 40%,99.2% 44%,99.3% 48%,98.9% 52%,99.3% 56%,99.6% 60%,99.5% 64%,98.9% 68%,98.8% 72%,99.7% 76%,98.9% 80%,98.7% 84%,99.3% 88%,99.3% 92%,99.7% 96%,100% 99.3%,96% 99.3%,92% 99.2%,88% 100.0%,84% 98.7%,80% 99.3%,76% 99.5%,72% 99.0%,68% 99.3%,64% 99.4%,60% 99.1%,56% 99.9%,52% 99.3%,48% 99.5%,44% 98.8%,40% 98.8%,36% 99.7%,32% 99.4%,28% 99.8%,24% 99.4%,20% 98.9%,16% 98.8%,12% 99.4%,8% 99.6%,4% 99.8%,0% 99.2%,1.2% 96%,0.2% 92%,1.0% 88%,0.0% 84%,0.3% 80%,0.3% 76%,0.9% 72%,0.4% 68%,0.5% 64%,0.8% 60%,0.1% 56%,1.0% 52%,0.2% 48%,0.7% 44%,0.3% 40%,0.3% 36%,0.7% 32%,0.6% 28%,0.5% 24%,0.5% 20%,0.7% 16%,0.2% 12%,0.3% 8%,0.8% 4%); }
+  .board .postit:nth-of-type(5)::after { background: radial-gradient(ellipse at center, transparent 65%, rgba(125,85,40,.09) 100%), var(--grain), var(--paper); clip-path: polygon(0% 0.8%,4% 0.7%,8% 1.1%,12% 0.8%,16% 1.1%,20% 0.3%,24% 1.0%,28% 1.1%,32% 1.2%,36% 0.4%,40% 0.4%,44% 1.2%,48% 0.3%,52% 1.3%,56% 1.2%,60% 0.2%,64% 0.3%,68% 0.9%,72% 0.3%,76% 0.1%,80% 1.1%,84% 0.5%,88% 1.0%,92% 0.2%,96% 0.5%,100% 0.9%,100.0% 4%,99.7% 8%,99.1% 12%,98.8% 16%,98.7% 20%,99.8% 24%,99.3% 28%,99.0% 32%,99.3% 36%,99.1% 40%,99.8% 44%,99.9% 48%,99.9% 52%,100.0% 56%,99.3% 60%,99.3% 64%,99.3% 68%,99.8% 72%,99.8% 76%,99.7% 80%,98.9% 84%,98.7% 88%,98.8% 92%,99.9% 96%,100% 99.9%,96% 98.8%,92% 99.4%,88% 99.0%,84% 99.6%,80% 99.4%,76% 99.3%,72% 99.4%,68% 99.2%,64% 100.0%,60% 99.1%,56% 98.9%,52% 99.8%,48% 99.4%,44% 99.0%,40% 99.5%,36% 99.7%,32% 99.8%,28% 99.3%,24% 100.0%,20% 98.8%,16% 99.0%,12% 99.1%,8% 98.9%,4% 99.2%,0% 99.5%,0.8% 96%,0.7% 92%,1.3% 88%,1.0% 84%,0.3% 80%,1.2% 76%,1.0% 72%,1.0% 68%,1.1% 64%,0.5% 60%,1.2% 56%,1.1% 52%,0.9% 48%,1.0% 44%,1.0% 40%,0.5% 36%,0.9% 32%,0.1% 28%,0.4% 24%,0.6% 20%,0.0% 16%,0.5% 12%,0.8% 8%,0.8% 4%); }
 </style>
 </helmet>
 
 <div data-m="shell" style="display: grid; grid-template-columns: 232px minmax(0, 1fr); min-height: 100vh; background: #FEFAE0;">
 
   <aside data-m="aside" style="position: sticky; top: 0; align-self: start; height: 100vh; display: flex; flex-direction: column; justify-content: space-between; gap: 30px; padding: 34px 26px; background: #40222E;">
-    <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #C0D6ED; text-decoration: none;">NANDINI GOYAL</a>
+    <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #C0D6ED; text-decoration: none;">NANDINI GOYAL</a>
     <nav style="display: flex; flex-direction: column; gap: 16px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">
       <a href="#about" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">01 &nbsp;about</a>
       <a href="#building" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">02 &nbsp;building</a>
       <a href="#creating" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">03 &nbsp;creating</a>
       <a href="#connecting" style="color: #FEFAE0; text-decoration: none;" style-hover="color: #C0D6ED">04 &nbsp;connecting</a>
     </nav>
-    <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">
+    <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">
       <a href="mailto:nandinigoyal450@gmail.com" style="color: #C0D6ED;">email</a>
       <a href="https://www.linkedin.com/in/nandini-goyal-" target="_blank" rel="noopener" style="color: #C0D6ED;">linkedin</a>
       <a href="/Nandini-Goyal-Resume.pdf" download="" style="color: #C0D6ED;">resume ↓</a>
@@ -172,10 +172,10 @@
             <image-slot id="site-beautyapp" shape="rounded" radius="10" placeholder="app screenshot"></image-slot>
           </div>
           <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Founder · iOS app</span>
+            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Founder · iOS app</span>
             <h3 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.01em; color: #8C2F4F;">glo</h3>
             <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #40222E; text-wrap: pretty;">a social beauty review app to promote honesty and transparency around product experiences. designed, built, and shipped it to the App Store solo.</p>
-            <a href="/glo" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">the full story →</a>
+            <a href="/glo" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">the full story →</a>
           </div>
         </article>
 
@@ -185,10 +185,10 @@
             <image-slot id="site-synth" shape="rounded" radius="10" placeholder="tool screenshot"></image-slot>
           </div>
           <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Web app · MVP</span>
+            <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #8C2F4F;">Web app · MVP</span>
             <h3 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.01em; color: #8C2F4F;">candid</h3>
             <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #40222E; text-wrap: pretty;">determines whether you should try a beauty product or not based on your skin profile.</p>
-            <a href="https://candid-app-kappa.vercel.app/" target="_blank" rel="noopener" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">try it →</a>
+            <a href="https://candid-app-kappa.vercel.app/" target="_blank" rel="noopener" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">try it →</a>
           </div>
         </article>
         </sc-if>
@@ -207,13 +207,13 @@
           <div class="pic"><image-slot id="site-vlogs" shape="rounded" radius="10" src="./uploads/IMG_0062.jpeg" placeholder="vlog thumbnail"></image-slot></div>
           <h3>daily vlogs</h3>
           <p>started these to learn how to edit but now i can't stop vlogging! little clips of my life &lt;3</p>
-          <a href="/vlogs" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">watch the highlights →</a>
+          <a href="/vlogs" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">watch the highlights →</a>
         </div>
         <div class="postit big">
           <div class="pic"><image-slot id="site-ingredients" shape="rounded" radius="10" placeholder="label / product shot"></image-slot></div>
           <h3>beauty deep dives</h3>
           <p>reading the back of the bottle so you don’t have to: what’s in it, what it does, and what’s just marketing.</p>
-          <a href="/deep-dives" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 13px;">see the series →</a>
+          <a href="/deep-dives" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px;">see the series →</a>
         </div>
         <sc-if value="{{ showEvents }}" hint-placeholder-val="{{ true }}">
         <div class="postit">
@@ -250,8 +250,8 @@
     </section>
 
     <footer data-m="foot" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; background: #8C2F4F; padding: 30px 64px;">
-      <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; letter-spacing: 0.08em; color: #FEFAE0;">© 2026 — always creating.</span>
-      <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 12px; color: #C0D6ED;">back to top ↑</a>
+      <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; letter-spacing: 0.08em; color: #FEFAE0;">© 2026 — always creating.</span>
+      <a href="#top" style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; color: #C0D6ED;">back to top ↑</a>
     </footer>
 
   </main>
