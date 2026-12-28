@@ -2,7 +2,7 @@
 
 Static site. No build step, no dependencies.
 
-Pages: `/` · `/vlogs` · `/deep-dives` · `/thoughts` · `/glo` · `/melli`
+Pages: `/` · `/vlogs` · `/deep-dives` · `/thoughts` · `/glo`
 
 ## first-time setup (once)
 
@@ -36,7 +36,7 @@ Vercel redeploys automatically in about 30 seconds.
 
 ## files
 
-- `index.html`, `vlogs.html`, `deep-dives.html`, `thoughts.html`, `glo.html`, `melli.html`
+- `index.html`, `vlogs.html`, `deep-dives.html`, `thoughts.html`, `glo.html`
 - `support.js`, `image-slot.js` — page runtime
 - `image-slots.state.json` — your photos, baked in (visitors can't change them)
 - `vercel.json` — clean URLs
