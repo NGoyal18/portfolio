@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>daily vlogs — nandini goyal</title>
+<title>vlogs — nandini goyal</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238C2F4F'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='bold' fill='%23C0D6ED' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
 <script src="./support.js"></script>
 </head>
@@ -45,6 +45,9 @@
     [data-m="phead"] h1 { font-size: 54px !important; }
     [data-m="topbar"] { padding: 16px 20px !important; }
   }
+  /* five tiles: three on top, two centered below */
+  @media (min-width: 1201px) { [data-m="tiles"] { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; } [data-m="tiles"] > div { grid-column: span 2; } [data-m="tiles"] > div:nth-child(4) { grid-column: 2 / span 2; } }
+  @media (min-width: 861px) and (max-width: 1200px) { [data-m="tiles"] > div:last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - 15px); } }
 </style>
 </helmet>
 
@@ -58,7 +61,7 @@
   <header data-m="phead" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 40px; padding: 56px 56px 36px;">
     <div style="display: flex; flex-direction: column; gap: 14px;">
       <span style="font-family: 'Courier Prime', 'Courier New', monospace; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #8C2F4F;">03 · creating — ongoing</span>
-      <h1 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(42px, 6.5vw, 88px); line-height: 1.1; letter-spacing: -0.01em; color: #8C2F4F; text-wrap: balance;">daily vlogs</h1>
+      <h1 style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(42px, 6.5vw, 88px); line-height: 1.1; letter-spacing: -0.01em; color: #8C2F4F; text-wrap: balance;">vlogs</h1>
       <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 50ch; color: #40222E; text-wrap: pretty;">edited on capcut.</p>
     </div>
     <div style="display: flex; padding-bottom: 6px;">
