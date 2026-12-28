@@ -13,7 +13,7 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Karla:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Karla:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;family=La+Belle+Aurore&amp;family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
 <style>
   body { margin: 0; background: #FEFAE0; font-family: Karla, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -75,16 +75,30 @@
     .road li::before { top: 0; bottom: 0; left: 9px; right: auto; border-top: 0; border-left: 3px dashed #C0D6ED; }
     .road li::after { top: -2px; }
   }
-  .namecard { position: relative; min-height: 440px; display: flex; align-items: center; justify-content: center; padding: 40px 20px; background-color: #FEFAE0; background-image: linear-gradient(90deg, rgba(192,214,237,.65) 50%, transparent 50%), linear-gradient(rgba(192,214,237,.65) 50%, transparent 50%); background-size: 56px 56px; }
-  .namecard h1 { margin: 0; background: #FEFAE0; border: 2px solid #8C2F4F; outline: 8px solid #FEFAE0; padding: 26px 40px 18px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: clamp(34px, 5.4vw, 76px); color: #8C2F4F; text-align: center; }
-  .sticker { position: absolute; width: 118px; height: 118px; filter: drop-shadow(0 4px 5px rgba(64,34,46,.3)); pointer-events: none; }
-  .about { position: relative; display: flex; align-items: center; justify-content: center; gap: 64px; padding: 80px 64px 150px; background: #FEFAE0; }
-  .polaroid { position: relative; flex: none; width: 290px; padding: 16px 16px 56px; background: #fff; box-shadow: 0 12px 24px rgba(64,34,46,.2); transform: rotate(-2.5deg); }
-  .polaroid::before { content: ""; position: absolute; top: -13px; left: 90px; width: 110px; height: 28px; background: rgba(192,214,237,.85); transform: rotate(3deg); z-index: 2; }
-  .polaroid .pic { height: 300px; overflow: hidden; }
-  .about .words { max-width: 520px; font-family: 'Courier Prime', 'Courier New', monospace; color: #40222E; }
-  .about h2 { margin: 0 0 18px; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 38px; color: #8C2F4F; }
-  .about p { margin: 0 0 16px; font-size: 18px; line-height: 1.7; }
+  :root { --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .13 0 0 0 0 .18 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .about { position: relative; display: flex; justify-content: center; padding: 90px 40px 100px; background: var(--grain), #FEFAE0; }
+  .collage { position: relative; width: 100%; max-width: 780px; }
+  .scrap { position: absolute; left: -54px; bottom: -34px; width: 62%; height: 68%; overflow: hidden; padding: 12px; background: var(--grain), #8C2F4F; color: rgba(254,250,224,.55); font: 19px/1.5 'La Belle Aurore', cursive; transform: rotate(-9deg); box-shadow: 0 8px 18px rgba(64,34,46,.2); }
+  .sheet-shadow { position: relative; filter: drop-shadow(0 10px 14px rgba(64,34,46,.28)); }
+  .sheet { position: relative; padding: 44px 56px 66px 104px; color: #40222E; font-family: 'Courier Prime', 'Courier New', monospace; clip-path: polygon(0% 0%,3% 0.3%,6% 0.1%,9% 0.5%,12% 0.2%,15% 0.1%,18% 0.5%,21% 1.1%,24% 1.0%,27% 0.9%,30% 0.3%,33% 0.6%,36% 0.3%,39% 0.2%,42% 0.1%,45% 0.3%,48% 1.1%,51% 1.0%,54% 1.0%,57% 1.0%,60% 0.2%,63% 0.4%,66% 0.8%,69% 0.9%,72% 1.0%,75% 1.1%,78% 0.1%,81% 0.7%,84% 0.8%,87% 0.6%,90% 0.2%,93% 0.6%,96% 0.1%,99% 1.1%,100% 0%,98.9% 4%,99.3% 8%,99.6% 12%,98.8% 16%,99.3% 20%,98.9% 24%,98.9% 28%,99.3% 32%,99.5% 36%,99.2% 40%,99.4% 44%,99.8% 48%,99.6% 52%,98.9% 56%,99.9% 60%,99.9% 64%,99.2% 68%,99.6% 72%,99.3% 76%,99.4% 80%,99.6% 84%,98.7% 88%,99.7% 92%,99.5% 96%,100% 98.6%,98% 99.5%,96% 98.4%,94% 99.3%,92% 99.1%,90% 98.1%,88% 99.2%,86% 98.5%,84% 97.6%,82% 99.7%,80% 99.8%,78% 99.4%,76% 98.0%,74% 98.4%,72% 99.4%,70% 99.1%,68% 99.5%,66% 98.8%,64% 99.9%,62% 98.2%,60% 97.7%,58% 97.5%,56% 98.1%,54% 97.5%,52% 100.0%,50% 99.2%,48% 97.5%,46% 98.0%,44% 98.9%,42% 97.5%,40% 98.4%,38% 97.9%,36% 99.2%,34% 99.5%,32% 98.8%,30% 99.6%,28% 99.0%,26% 97.5%,24% 99.1%,22% 100.0%,20% 99.9%,18% 99.6%,16% 98.0%,14% 99.1%,12% 99.2%,10% 99.7%,8% 97.4%,6% 98.9%,4% 99.5%,2% 99.8%,0% 99%);
+    background: radial-gradient(circle at 26px 20px, rgba(64,34,46,.28) 9px, transparent 10px) 0 24px / 100% 64px repeat-y, linear-gradient(90deg, transparent 76px, rgba(140,47,79,.6) 76px 78px, transparent 78px), repeating-linear-gradient(transparent 0 31px, rgba(110,140,185,.5) 31px 32px) 0 12px, var(--grain), #f6f1da; }
+  .about h2 { margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-weight: 400; font-size: 40px; line-height: 64px; color: #8C2F4F; }
+  .about p { margin: 0 0 32px; font-size: 18px; line-height: 32px; }
+  .clip { position: absolute; right: -14px; top: -52px; width: 100px; transform: rotate(8deg); filter: drop-shadow(0 4px 4px rgba(64,34,46,.3)); }
+  .star { position: absolute; left: -46px; bottom: -30px; width: 112px; transform: rotate(-12deg); filter: drop-shadow(0 5px 5px rgba(64,34,46,.35)); }
+  .polaroid { position: absolute; right: -120px; bottom: -44px; width: 176px; padding: 10px 10px 34px; background: #fff; box-shadow: 0 10px 20px rgba(64,34,46,.25); transform: rotate(5deg); }
+  .polaroid .pic { height: 180px; overflow: hidden; }
+  @media (max-width: 1200px) { .polaroid { position: relative; right: auto; bottom: auto; margin: 40px 0 0 auto; } }
+  @media (max-width: 860px) {
+    .about { padding: 64px 16px 56px; }
+    .sheet { padding: 30px 20px 50px 52px; background: linear-gradient(90deg, transparent 36px, rgba(140,47,79,.6) 36px 38px, transparent 38px), repeating-linear-gradient(transparent 0 31px, rgba(110,140,185,.5) 31px 32px) 0 30px, var(--grain), #f6f1da; }
+    .about h2 { font-size: 30px; } .about p { font-size: 16px; }
+    .scrap { left: -8px; top: 62%; bottom: auto; height: 260px; width: 70%; } .star { left: -8px; width: 76px; } .clip { right: -4px; width: 70px; top: -38px; }
+  }
+  /* textures: denim, corduroy, felt */
+  #building { background: var(--grain), repeating-linear-gradient(45deg, rgba(255,255,255,.38) 0 2px, transparent 2px 5px), repeating-linear-gradient(-45deg, rgba(70,100,140,.09) 0 1px, transparent 1px 4px), #C0D6ED !important; }
+  #creating { background: var(--grain), repeating-linear-gradient(90deg, rgba(30,5,15,.34) 0, rgba(30,5,15,0) 5px, rgba(255,215,230,.16) 9px, rgba(30,5,15,0) 13px, rgba(30,5,15,.34) 18px), #8C2F4F !important; }
+  #connecting { background: var(--grain), radial-gradient(rgba(254,250,224,.07) 1px, transparent 1.6px) 0 0 / 9px 9px, radial-gradient(rgba(0,0,0,.22) 1px, transparent 1.6px) 4px 5px / 11px 11px, #40222E !important; }
   .band { height: 46px; border-top: 2px solid #8C2F4F; }
   .stripes { background: repeating-linear-gradient(90deg, #8C2F4F 0 18px, #FEFAE0 18px 36px); }
   .gingham { background-color: #FEFAE0; background-image: linear-gradient(90deg, rgba(140,47,79,.55) 50%, transparent 50%), linear-gradient(rgba(140,47,79,.55) 50%, transparent 50%); background-size: 30px 30px; }
@@ -117,26 +131,24 @@
 
   <main id="top" style="display: flex; flex-direction: column; min-width: 0;">
 
-    <header class="namecard">
-      <img class="sticker" src="/img/stickers/airmail.svg" alt="" style="left:6%;top:36px;transform:rotate(-9deg)">
-      <img class="sticker" src="/img/stickers/camera.svg" alt="" style="right:7%;top:44px;transform:rotate(8deg)">
-      <img class="sticker" src="/img/stickers/coffee.svg" alt="" style="left:13%;bottom:30px;transform:rotate(7deg)">
-      <img class="sticker" src="/img/stickers/lipstick.svg" alt="" style="right:14%;bottom:28px;transform:rotate(-10deg)">
-      <h1>nandini goyal</h1>
-    </header>
+    
 
     <section id="about" class="about">
-      <div class="polaroid"><div class="pic"><image-slot id="site-portrait" shape="rect" placeholder="a photo of you"></image-slot></div></div>
-      <div class="words">
-        <h2>hi, i'm nandini.</h2>
-        <p>i like problems with a lot of moving parts and no clean answer. that's how i ended up decoding skincare labels, building an app for my own confusion in the beauty aisle, and teaching myself to edit videos.</p>
-        <p>by day i'm an investment analyst at PGIM, with a finance degree and CS minor from northeastern.</p>
+      <div class="collage">
+        <div class="scrap" aria-hidden="true">side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads · side quests · skincare labels · little vlogs · junk journals · beads ·</div>
+        <div class="sheet-shadow"><div class="sheet">
+          <h2>hi, i'm nandini.</h2>
+          <p>i like problems with a lot of moving parts and no clean answer. that's how i ended up decoding skincare labels, building an app for my own confusion in the beauty aisle, and teaching myself to edit videos.</p>
+          <p>by day i'm an investment analyst at PGIM, with a finance degree and CS minor from northeastern.</p>
+        </div></div>
+        <svg class="clip" viewBox="0 0 120 130" aria-hidden="true"><circle cx="60" cy="34" r="26" fill="#C0D6ED" stroke="#8fabca" stroke-width="3"/><circle cx="60" cy="34" r="10" fill="#FEFAE0" stroke="#8fabca" stroke-width="3"/><path d="M28 58h64l16 58q-48 12-96 0z" fill="#C0D6ED" stroke="#8fabca" stroke-width="3" stroke-linejoin="round"/><path d="M36 68h48" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/></svg><svg class="star" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="chr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#a9adb4"/><stop offset=".5" stop-color="#f2f3f5"/><stop offset=".72" stop-color="#6f737b"/><stop offset="1" stop-color="#d9dbe0"/></linearGradient></defs><path d="M60 8 74 43 112 47 83 71 93 109 60 88 27 109 37 71 8 47 46 43Z" fill="url(#chr)" stroke="url(#chr)" stroke-width="12" stroke-linejoin="round"/><path d="M60 28 69 50 92 53 73 67 79 90 60 77 45 68 33 54 52 50Z" fill="#fff" opacity=".28"/></svg>
+        <div class="polaroid"><div class="pic"><image-slot id="site-portrait" shape="rect" placeholder="a photo of you"></image-slot></div></div>
       </div>
-      <img class="sticker" src="/img/stickers/typewriter.svg" alt="" style="right:5%;bottom:14px;transform:rotate(6deg)">
     </section>
 
-    <div class="band stripes"></div>
+    <div class="band gingham"></div>
 
+    
     <section id="building" data-m="sect" style="background: #C0D6ED; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
         <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #8C2F4F;">02</span>
@@ -212,7 +224,7 @@
       </div>
     </section>
 
-    <div class="band grid"></div>
+    <div class="band gingham"></div>
 
     <section id="connecting" data-m="sect" style="background: #40222E; border-top: 2px solid #8C2F4F; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
