@@ -13,7 +13,7 @@
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Karla:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Karla:wght@400;500;700&amp;family=DM+Mono:wght@400;500&amp;family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
 <script src="./image-slot.js"></script>
 <style>
   body { margin: 0; background: #FEFAE0; font-family: Karla, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -75,6 +75,12 @@
     .road li::before { top: 0; bottom: 0; left: 9px; right: auto; border-top: 0; border-left: 3px dashed #C0D6ED; }
     .road li::after { top: -2px; }
   }
+  /* typewriter fonts: hero + about */
+  [data-m="hero"] h1 { font-family: 'Special Elite', 'Courier New', monospace !important; font-weight: 400 !important; font-size: clamp(42px, 5.6vw, 82px) !important; line-height: 1.08 !important; letter-spacing: -0.02em !important; }
+  [data-m="hero"] span, [data-m="hero"] p, #about p, #about span { font-family: 'Courier Prime', 'Courier New', monospace !important; }
+  [data-m="hero"] p { font-size: 18px !important; }
+  #about p { font-size: clamp(18px, 1.6vw, 21px) !important; line-height: 1.7 !important; letter-spacing: 0 !important; max-width: 60ch !important; }
+  @media (max-width: 860px) { [data-m="hero"] h1 { font-size: 40px !important; } }
 </style>
 </helmet>
 
