@@ -349,6 +349,8 @@
     '  background:transparent;overflow:visible;' +
     '  display:flex;gap:6px;opacity:0;pointer-events:none;transition:opacity .12s;z-index:2;' +
     '  white-space:nowrap}' +
+    // Visitors get no editor buttons at all, so none can take keyboard focus.
+    ':host(:not([data-editable])) .ctl{display:none}' +
     // While reframing, the spill owns the top layer and would swallow every
     // click on the in-frame controls. Promoting .ctl into the top layer
     // ABOVE the spill (shown after it — later popovers stack higher) keeps
