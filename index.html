@@ -56,10 +56,10 @@
   <aside data-m="aside" style="position: sticky; top: 0; align-self: start; height: 100vh; display: flex; flex-direction: column; justify-content: space-between; gap: 30px; padding: 34px 26px; background: #862B10;">
     <a href="#top" style="font-family: 'DM Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: #FCC652; text-decoration: none;">NANDINI GOYAL</a>
     <nav style="display: flex; flex-direction: column; gap: 16px; font-family: 'DM Mono', monospace; font-size: 14px;">
-      <a href="#content" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">01 &nbsp;content</a>
-      <a href="#coding" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">02 &nbsp;coding</a>
-      <a href="#misc" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">03 &nbsp;misc.</a>
-      <a href="#about" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">04 &nbsp;about</a>
+      <a href="#about" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">01 &nbsp;about</a>
+      <a href="#building" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">02 &nbsp;building</a>
+      <a href="#creating" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">03 &nbsp;creating</a>
+      <a href="#connecting" style="color: #FDF8DC; text-decoration: none;" style-hover="color: #FCC652">04 &nbsp;connecting</a>
     </nav>
     <div style="display: flex; flex-direction: column; gap: 10px; font-family: 'DM Mono', monospace; font-size: 13px;">
       <a href="mailto:nandinigoyal450@gmail.com" style="color: #FCC652;">email</a>
@@ -84,43 +84,20 @@
       </div>
     </header>
 
-    <section id="content" data-m="sect" style="background: #B0C99A; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
-      <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #862B10;">01</span>
-        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #862B10;">content</h2>
+    <section id="about" data-m="about" style="display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 40px; align-items: center; border-top: 2px solid #862B10; padding: 60px 64px 72px;">
+      <div style="width: 220px; height: 220px; border: 2px solid #862B10; border-radius: 999px; overflow: hidden;">
+        <image-slot id="site-portrait" shape="circle" placeholder="a photo of you"></image-slot>
       </div>
-
-      <div style="display: flex; flex-direction: column; gap: 22px; max-width: 1180px;">
-        <article data-m="row" style="display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: center; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 20px;">
-          <div style="height: 200px; border-radius: 10px; overflow: hidden;">
-            <image-slot id="site-vlogs" shape="rounded" radius="10" src="./uploads/IMG_0062.jpeg" placeholder="vlog thumbnail"></image-slot>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #862B10;">ONGOING · JUST FOR FUN&nbsp;<span style="letter-spacing: 1.1px;">·</span>&nbsp;TIKTOK</span>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #862B10;">daily vlogs</h3>
-            <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #5A3A28; text-wrap: pretty;">started these to learn how to edit but now i can't stop vlogging! little clips of my life &lt;3</p>
-            <a href="/vlogs" style="font-family: 'DM Mono', monospace; font-size: 13px;">watch the highlights →</a>
-          </div>
-        </article>
-
-        <article data-m="row" style="display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: center; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 20px;">
-          <div style="height: 200px; border-radius: 10px; overflow: hidden;">
-            <image-slot id="site-ingredients" shape="rounded" radius="10" placeholder="label / product shot"></image-slot>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: 11px;">
-            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #862B10;">ONGOING · research&nbsp;<span style="letter-spacing: 1.1px;">· TIKTOK</span></span>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #862B10;">beauty deep dives</h3>
-            <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #5A3A28; text-wrap: pretty;">reading the back of the bottle so you don’t have to: what’s in it, what it does, and what’s just marketing.</p>
-            <a href="/deep-dives" style="font-family: 'DM Mono', monospace; font-size: 13px;">see the series →</a>
-          </div>
-        </article>
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #7A5A44;">01 &nbsp;about</span><p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; letter-spacing: -0.01em; max-width: 46ch; color: #862B10; text-wrap: pretty;">I’m Nandini, an investment analyst at PGIM. I graduated Northeastern University with a BS in Finance and a CS minor. I like problems with a lot of moving parts and no clean answer, which is probably why I keep ending up in weird corners outside of finance: reverse-engineering what's actually in your skincare, building an app because I couldn't find one that solved my confusion in the beauty aisle, teaching myself to edit videos to practice storytelling, just to name a few. These days, you can find me crafting, vlogging, reading a thriller, or bookmarking yet another cafe on Beli. I hope all of my side quests inspire you to pursue one too.</p>
+        
       </div>
     </section>
 
-    <section id="coding" data-m="sect" style="background: #FCC652; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
+    <section id="building" data-m="sect" style="background: #FCC652; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
       <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
         <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #4A6B36;">02</span>
-        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #862B10;">coding</h2>
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #862B10;">building</h2>
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 22px; max-width: 1180px;">
@@ -152,45 +129,80 @@
       </div>
     </section>
 
-    <sc-if value="{{ showEvents }}" hint-placeholder-val="{{ true }}">
-      <section id="misc" data-m="sect" style="background: #3B4A2A; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
-        <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
-          <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #FCF6C8;">03</span>
-          <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #FCF6C8;">hobbies</h2>
-        </div>
-        <div data-m="tiles" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; max-width: 1180px;">
+    <section id="creating" data-m="sect" style="background: #B0C99A; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
+      <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
+        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #862B10;">03</span>
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #862B10;">creating</h2>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 22px; max-width: 1180px;">
+        <article data-m="row" style="display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: center; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 20px;">
+          <div style="height: 200px; border-radius: 10px; overflow: hidden;">
+            <image-slot id="site-vlogs" shape="rounded" radius="10" src="./uploads/IMG_0062.jpeg" placeholder="vlog thumbnail"></image-slot>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px;">
+            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #862B10;">ONGOING · JUST FOR FUN&nbsp;<span style="letter-spacing: 1.1px;">·</span>&nbsp;TIKTOK</span>
+            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #862B10;">daily vlogs</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #5A3A28; text-wrap: pretty;">started these to learn how to edit but now i can't stop vlogging! little clips of my life &lt;3</p>
+            <a href="/vlogs" style="font-family: 'DM Mono', monospace; font-size: 13px;">watch the highlights →</a>
+          </div>
+        </article>
+
+        <article data-m="row" style="display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px; align-items: center; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 20px;">
+          <div style="height: 200px; border-radius: 10px; overflow: hidden;">
+            <image-slot id="site-ingredients" shape="rounded" radius="10" placeholder="label / product shot"></image-slot>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 11px;">
+            <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #862B10;">ONGOING · research&nbsp;<span style="letter-spacing: 1.1px;">· TIKTOK</span></span>
+            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: clamp(26px, 2.6vw, 32px); letter-spacing: -0.02em; color: #862B10;">beauty deep dives</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 54ch; color: #5A3A28; text-wrap: pretty;">reading the back of the bottle so you don’t have to: what’s in it, what it does, and what’s just marketing.</p>
+            <a href="/deep-dives" style="font-family: 'DM Mono', monospace; font-size: 13px;">see the series →</a>
+          </div>
+        </article>
+      </div>
+      <sc-if value="{{ showEvents }}" hint-placeholder-val="{{ true }}">
+        <div data-m="tiles" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; max-width: 1180px; margin-top: 34px;">
           <div style="display: flex; flex-direction: column; gap: 12px;">
-            <div style="height: 200px; border: 2px solid #FCF6C8; border-radius: 14px; overflow: hidden;">
+            <div style="height: 200px; border: 2px solid #862B10; border-radius: 14px; overflow: hidden;">
               <image-slot id="site-misc-1" shape="rect" placeholder="photo"></image-slot>
             </div>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #FCF6C8;">hosting</h3>
-            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E4E9CE; text-wrap: pretty;">little gatherings i plan end to end</p>
+            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #862B10;">hosting</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A3A28; text-wrap: pretty;">little gatherings i plan end to end</p>
           </div>
           <div style="display: flex; flex-direction: column; gap: 12px;">
-            <div style="height: 200px; border: 2px solid #FCF6C8; border-radius: 14px; overflow: hidden;">
+            <div style="height: 200px; border: 2px solid #862B10; border-radius: 14px; overflow: hidden;">
               <image-slot id="site-misc-2" shape="rect" placeholder="photo"></image-slot>
             </div>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #FCF6C8;">junk journaling</h3>
-            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E4E9CE; text-wrap: pretty;">nothing is ever junk</p>
+            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #862B10;">junk journaling</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A3A28; text-wrap: pretty;">nothing is ever junk</p>
           </div>
           <div style="display: flex; flex-direction: column; gap: 12px;">
-            <div style="height: 200px; border: 2px solid #FCF6C8; border-radius: 14px; overflow: hidden;">
+            <div style="height: 200px; border: 2px solid #862B10; border-radius: 14px; overflow: hidden;">
               <image-slot id="site-misc-3" shape="rect" placeholder="photo"></image-slot>
             </div>
-            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #FCF6C8;">beaded jewelry</h3>
-            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #E4E9CE; text-wrap: pretty;">don't ask how many beads i have</p>
+            <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em; color: #862B10;">beaded jewelry</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #5A3A28; text-wrap: pretty;">don't ask how many beads i have</p>
           </div>
         </div>
-      </section>
-    </sc-if>
+      </sc-if>
+    </section>
 
-    <section id="about" data-m="about" style="display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 40px; align-items: center; border-top: 2px solid #862B10; padding: 60px 64px 72px;">
-      <div style="width: 220px; height: 220px; border: 2px solid #862B10; border-radius: 999px; overflow: hidden;">
-        <image-slot id="site-portrait" shape="circle" placeholder="a photo of you"></image-slot>
+    <section id="connecting" data-m="sect" style="background: #3B4A2A; border-top: 2px solid #862B10; padding: 52px 64px 60px;">
+      <div style="display: flex; align-items: baseline; gap: 18px; padding-bottom: 30px;">
+        <span style="font-family: 'DM Mono', monospace; font-size: 14px; color: #FCF6C8;">04</span>
+        <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 52px); letter-spacing: -0.03em; color: #FCF6C8;">connecting</h2>
       </div>
-      <div style="display: flex; flex-direction: column; gap: 16px;">
-        <span style="font-family: 'DM Mono', monospace; font-size: 13px; color: #7A5A44;">04 &nbsp;About</span><p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; letter-spacing: -0.01em; max-width: 46ch; color: #862B10; text-wrap: pretty;">I’m Nandini, an investment analyst at PGIM. I graduated Northeastern University with a BS in Finance and a CS minor. I like problems with a lot of moving parts and no clean answer, which is probably why I keep ending up in weird corners outside of finance: reverse-engineering what's actually in your skincare, building an app because I couldn't find one that solved my confusion in the beauty aisle, teaching myself to edit videos to practice storytelling, just to name a few. These days, you can find me crafting, vlogging, reading a thriller, or bookmarking yet another cafe on Beli. I hope all of my side quests inspire you to pursue one too.</p>
-        
+      <div data-m="row" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; max-width: 1180px;">
+        <article style="display: flex; flex-direction: column; gap: 12px; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 24px;">
+          <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A6B36;">northeastern women in finance</span>
+          <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em; color: #862B10;">mentoring</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5A3A28; text-wrap: pretty;">led peer mentorship, professional mentorship and community impact teams as chief impact officer, and later mentored students on the NYC trek.</p>
+        </article>
+        <article style="display: flex; flex-direction: column; gap: 12px; background: #FFFCEC; border: 2px solid #862B10; border-radius: 16px; padding: 24px;">
+          <span style="font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #4A6B36;">PGIM · 2026</span>
+          <h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 26px; letter-spacing: -0.02em; color: #862B10;">bringing the trek to my office</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5A3A28; text-wrap: pretty;">helped host northeastern women in finance students at PGIM, so they could see careers they might not have otherwise.</p>
+        </article>
       </div>
     </section>
 
